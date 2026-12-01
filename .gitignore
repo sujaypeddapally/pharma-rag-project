@@ -1,8 +1,18 @@
-
-.venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
 .env
-.chroma/
-data/documents/
 .streamlit/secrets.toml
+
+# ChromaDB
+data/chroma_db/
+
+# Pharmaceutical PDFs
+data/rag_pdfs/
